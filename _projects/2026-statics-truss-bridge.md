@@ -6,7 +6,11 @@ permalink: /projects/statics-truss-bridge/
 
 ## ENGRD 2020 Statics Portfolio
 
-I analyzed a 12 m pedestrian bridge with two identical steel side trusses spaced 2.0 m apart. I selected Iteration 2 because it reduced the combined truss-member mass by 23.3%, to 338.7 kg. In the planar truss model, the minimum factor of safety was 4.88 and the maximum vertical joint deflection was 1.82 mm.
+I designed and analyzed a 12 m pedestrian truss bridge, then reduced the modeled mass of its two steel side trusses by 23.3%. I kept larger tubes in the top chord and end diagonals and used smaller tubes elsewhere. The final iteration weighed 338.7 kg, with a minimum factor of safety of 4.88 and a maximum vertical joint deflection of 1.82 mm in the planar model.
+
+<img width="1113" height="433" alt="image" src="https://github.com/user-attachments/assets/d6c09023-f853-49de-a46a-de5bc554c080" />
+Figure 1. Side elevation of the selected truss. The bridge uses two identical side trusses spaced 2.0 m apart.
+
 ## Design Process
 
 My goal was to reduce the mass of the two side trusses while achieving
@@ -23,12 +27,13 @@ buckling, and used virtual work to calculate vertical deflection.
 
 ## Final Design
 
-Iteration 1 used 60 × 60 × 3 mm square steel tubes throughout and had
-a combined truss-member mass of 441.6 kg. For Iteration 2, I kept those
-tubes in the top chord and end diagonals and used 40 × 40 × 3 mm tubes
-elsewhere. I recommend Iteration 2 for the modeled load case because
-it meets both limits at a lower mass. Buckling of end diagonals AF
-and HE governs the factor of safety. The mass covers the two side
-trusses, excluding the deck and connections.
+## Design Comparison
+
+| Design | Square steel tube sizes | Combined mass of both side trusses |
+| --- | --- | ---: |
+| Iteration 1 · Baseline | 60 × 60 × 3 mm throughout | 441.6 kg |
+| Iteration 2 · Selected | 60 × 60 × 3 mm for AF, FG, GH, and HE. 40 × 40 × 3 mm elsewhere. | 338.7 kg |
+
+Iteration 2 saved **102.9 kg (23.3%)**. Euler buckling of end diagonals AF and HE governed the minimum factor of safety of **4.88**, above the required **2.0**. The maximum vertical joint deflection was **1.82 mm**, below the **25 mm** limit. The mass comparison covers the two side trusses and excludes the deck and connections.
 
 [View my drawings and calculations (PDF)]({{ '/assets/statics-truss-calculations.pdf' | relative_url }})
