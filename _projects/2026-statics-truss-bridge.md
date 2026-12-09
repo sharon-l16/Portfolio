@@ -9,7 +9,7 @@ permalink: /projects/statics-truss-bridge/
 I designed and analyzed a 12 m pedestrian truss bridge, then reduced the modeled mass of its two steel side trusses by 23.3%. I kept larger tubes in the top chord and end diagonals and used smaller tubes elsewhere. The final iteration weighed 338.7 kg, with a minimum factor of safety of 4.88 and a maximum vertical joint deflection of 1.82 mm in the planar model.
 
 <img width="1113" height="433" alt="image" src="https://github.com/user-attachments/assets/d6c09023-f853-49de-a46a-de5bc554c080" />
-Figure 1. Side elevation of the selected truss. The bridge uses two identical side trusses spaced 2.0 m apart.
+**Figure 1.** *Side elevation of the selected truss (Iteration 2). The bridge uses two identical side trusses spaced 2.0 m apart.*
 
 ## Design Process
 
